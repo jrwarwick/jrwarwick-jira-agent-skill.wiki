@@ -13,3 +13,5 @@ increase contextual awareness with api features.
 workflow awareness.
 
 multiple projects awareness, possibly only serving one, but allow to "transfer" ticket out to other project (scenario: someone files a bug on the wrong project)
+
+Compatibility with JIRA's "cloud"/hosted-instance service offering. This would impact/require at least auth and probably project handling.
