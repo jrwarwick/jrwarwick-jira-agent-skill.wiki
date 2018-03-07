@@ -4,6 +4,18 @@ New optional contact setting:  SMS-gateway email address for the "service desk m
 
 convert to decorator notation for handlers in __init__.py
 
+probably should be a separate skill, (or just a collection of facts for one of the fall-backs) but:
+FAQ:
+ * guest wifi password (with optional RFID scan/read to authorize divulgence)
+ * corporate login/network domain name
+ * corporate VPN URL, & general auth scheme
+ * corporate intranet website homepage URL
+ * corporate FTP (or similar service) URL and auth scheme
+ * webmail url
+ * email attachment size limit
+ * email mailbox size limit
+ * spam/mail-filtering service name and management console url
+
 increase contextual awareness with api features.
 
 alternative/fallback environment variables:
