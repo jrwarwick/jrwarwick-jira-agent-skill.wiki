@@ -4,6 +4,8 @@ New optional contact setting:  SMS-gateway email address for the "service desk m
 
 convert to decorator notation for handlers in __init__.py
 
+would there be any special value in and/or requirements for an "after-hours" mode? Anything additional mycroft could/should do/not do?
+
 probably should be a separate skill, (or just a collection of facts for one of the fall-backs) but:
 FAQ:
  * guest wifi password (with optional RFID scan/read to authorize divulgence)
