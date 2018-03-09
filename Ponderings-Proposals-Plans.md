@@ -8,7 +8,9 @@ more 'agent' terminology.
 
 would there be any special value in and/or requirements for an "after-hours" mode? Anything additional mycroft could/should do/not do?
 
-probably should be a separate skill, (or just a collection of facts for one of the fall-backs) but:
+Probably should be a separate skill, 
+(or just a collection of facts for one of the fall-backs, or possibly according to [beta release blog](https://mycroft.ai/blog/mycroft-18-02-and-beyond/?utm_source=ActiveCampaign&utm_medium=email&utm_content=We+re+in+BETA++What+version+are+you+on%3F&utm_campaign=3%2F7%2F18+Newsletter+-+Womens+Day+Version+-+Day+2) "Persona
+More on this soon – it will let Mycroft have opinions and *customized knowledge*")  but anyway:
 FAQ:
  * guest wifi password (with optional RFID scan/read to authorize divulgence)
  * corporate login/network domain name
