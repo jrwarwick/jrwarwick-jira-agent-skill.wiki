@@ -30,6 +30,7 @@ alternative/fallback environment variables:
 
 alternative/fallback for people who do not want to put passwords into home.mycroft.ai AND do not want do ssh into mycroft and edit files.
 
+intents for inquiry on license consumption/capacity.
 
 workflow awareness.
 
