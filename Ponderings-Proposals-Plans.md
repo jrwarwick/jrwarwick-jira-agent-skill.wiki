@@ -4,6 +4,8 @@ New optional contact setting:  SMS-gateway email address for the "service desk m
 
 convert to decorator notation for handlers in __init__.py
 
+more 'agent' terminology. 
+
 would there be any special value in and/or requirements for an "after-hours" mode? Anything additional mycroft could/should do/not do?
 
 probably should be a separate skill, (or just a collection of facts for one of the fall-backs) but:
@@ -19,6 +21,7 @@ FAQ:
  * spam/mail-filtering service name and management console url
 
 increase contextual awareness with api features.
+once contextual awareness is increased: for a specific issue, have the option to escalate or set a duedate or request a callback.
 
 alternative/fallback environment variables:
 * export JIRA_USER=username
@@ -33,3 +36,5 @@ workflow awareness.
 multiple projects awareness, possibly only serving one, but allow to "transfer" ticket out to other project (scenario: someone files a bug on the wrong project)
 
 Compatibility with JIRA's "cloud"/hosted-instance service offering. This would impact/require at least auth and probably project handling.
+
+accept an RFID scan (or rather generalize a serial input on some GPIO pins, spec'd to what ever pins an RFID prox card scan would use) to identify user. Might need some kind of LDAP lookup though.
