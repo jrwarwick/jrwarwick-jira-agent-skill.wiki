@@ -21,7 +21,12 @@ FAQ:
  * spam/mail-filtering service name and management console url
 
 increase contextual awareness with api features.
-once contextual awareness is increased: for a specific issue, have the option to escalate or set a duedate or request a callback.
+once contextual awareness is increased: for a specific issue, have the option to
+ * escalate 
+ * set a duedate 
+ * add a tag
+ * add participants
+ * request a callback/update.
 
 alternative/fallback environment variables:
 * export JIRA_USER=username
