@@ -22,6 +22,15 @@ FAQ:
  * email mailbox size limit
  * spam/mail-filtering service name and management console url
 
+Auto-disconnect/reconnect on credentials change, pianobar-skill has an example:
+```   def initialize(self):
+        self._load_vocab_files()
+
+        # Check and then monitor for credential changes
+        self.settings.set_changed_callback(self.on_websettings_changed)
+        self.on_websettings_changed()
+```
+
 increase contextual awareness with api features.
 once contextual awareness is increased: for a specific issue, have the option to
  * escalate 
