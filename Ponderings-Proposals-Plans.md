@@ -2,13 +2,13 @@ Tags: start with a "VIP" tag, which gets extra attention. Possibly periodic scan
 
 New optional contact setting:  SMS-gateway email address for the "service desk manager/lead". This is for escalations and urgent notifications of various sorts.
 
-convert to decorator notation for handlers in __init__.py
+Convert to decorator notation for handlers in __init__.py
 
-more 'agent' terminology. 
+More 'agent' terminology. 
 
 would there be any special value in and/or requirements for an "after-hours" mode? Anything additional mycroft could/should do/not do?
 
-Probably should be a separate skill, 
+Probably should be a separate skill, [WIP:  https://github.com/jrwarwick/skill-corporate-i-t-f-a-q] 
 (or just a collection of facts for one of the fall-backs, or possibly according to [beta release blog](https://mycroft.ai/blog/mycroft-18-02-and-beyond/?utm_source=ActiveCampaign&utm_medium=email&utm_content=We+re+in+BETA++What+version+are+you+on%3F&utm_campaign=3%2F7%2F18+Newsletter+-+Womens+Day+Version+-+Day+2) "Persona
 More on this soon – it will let Mycroft have opinions and *customized knowledge*")  but anyway:
 FAQ:
@@ -48,7 +48,10 @@ alternative/fallback for people who do not want to put passwords into home.mycro
 
 intents for inquiry on license consumption/capacity.
 
-workflow awareness.
+Workflow awareness. (e.g., approval workflow, troubleshooting workflow)
+
+Does the concent of priority-matrix (urgency x impact) need recognition? How will it interact/affect direct priority setting?
+  https://confluence.atlassian.com/servicedeskserver/calculating-priority-automatically-939926661.html
 
 multiple projects awareness, possibly only serving one, but allow to "transfer" ticket out to other project (scenario: someone files a bug on the wrong project)
 
